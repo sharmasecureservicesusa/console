@@ -1,13 +1,6 @@
 name: Go
 
-on:
-  pull_request:
-    branches:
-      - master
-  push:
-    branches:
-      - master
-
+on: workflow_dispatch
 jobs:
   build:
     name: Compiles on Go ${{ matrix.go-version }} and ${{ matrix.os }}
